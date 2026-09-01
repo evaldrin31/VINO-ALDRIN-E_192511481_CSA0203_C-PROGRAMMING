@@ -1,0 +1,28 @@
+#include<stdio.h>
+int main()
+{
+int i,l;
+float p,a;
+for(i=0;i<15;i++)
+{
+scanf("%d",&l);
+if(l==-1)
+continue;
+if(l>500)
+{
+printf("Grid Failure");
+break;
+}
+p=l*100.0/500;
+a=500-l;
+printf("Load Percentage=%.2f%%\n",p);
+printf("Available Capacity=%.2f MW\n",a);
+if(p<=60)
+printf("Normal\n");
+else if(p<=85)
+printf("High Load\n");
+else
+printf("Critical\n");
+}
+return 0;
+}

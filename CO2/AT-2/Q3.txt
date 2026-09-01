@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main()
+{
+int i,d,s=250000;
+for(i=0;i<25;i++)
+{
+scanf("%d",&d);
+if(d==-1)
+continue;
+if(s==0)
+break;
+s=s-d;
+printf("Remaining Stock=%d\n",s);
+if(d>=10000)
+printf("Sufficient\n");
+else if(d>=8000)
+printf("Minimum Requirement\n");
+else
+printf("Emergency Supply Required\n");
+}
+return 0;
+}
